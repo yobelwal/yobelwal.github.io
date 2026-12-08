@@ -34,11 +34,28 @@ All paths below are relative to the repository root.
 
 Only publish information you can support. Do not add empty sections, placeholder cards, invented outcomes, or inactive buttons.
 
+### Recruiter-focused content requirements
+
+**Resume incorporation status: No resume content has been supplied or incorporated yet.** The current site presents confirmed technologies, AI exploration, and personal interests—not a resume-based professional history.
+
+Once public-safe resume content is supplied, use it to make the site recruiter-focused while preserving the current creative design:
+
+- Rewrite the professional summary using only supported facts.
+- Present experience as a concise, readable timeline of highlights rather than copying the entire resume. Preserve exact job titles, employers, dates, and the scope of Yogesh’s contributions.
+- Add education, certifications, and selected achievements only where supported by the supplied content. Never invent metrics, accomplishments, qualifications, or project links.
+- Keep professional work distinct from personal projects and AI exploration.
+- Do not publish phone numbers, home addresses, customer identities, internal links, or confidential company information, even if they appear in source material.
+- Add populated sections to navigation so recruiters can quickly find verified career evidence. Do not create empty career sections while waiting for content.
+- Update the incorporation status above when resume-based content is actually added, and summarize what was incorporated in the same pull request.
+
+The `id="beyond-work"` section contains the confirmed personal interests: reading books, learning AI, and exploring new places. Keep these separate from professional qualifications.
+
 ### Experience, selected work, and writing
 
 Add a `<section>` inside `<main>`, before Connect. Give it a unique ID, `class="section-space page-width"`, an `<h2>` heading with its own ID, and `aria-labelledby` pointing to that heading ID. Follow the existing About section as a simple structural example.
 
 - **Experience** (`id="experience"`): include the verified role, organization, dates, and concise contributions. Keep this separate from personal projects and exploration.
+- **Education**, **certifications**, and **selected achievements**: create clearly headed sections only when the supplied resume supports them; retain accurate names and dates without implying unverified qualifications.
 - **Selected work** (`id="work"`): use an `<article>` and `<h3>` per project. Explain the problem, your contribution, the approach, and only supported outcomes. Label personal projects explicitly and link to evidence you are allowed to share.
 - **Technical writing** (`id="writing"`): add descriptive article links, brief summaries, and accurate publication dates if supplied.
 
@@ -48,7 +65,9 @@ For each populated section, add an ordinary link inside `<nav aria-label="Main n
 
 **A resume uploaded to this public repository will be public, including in Git history. Redact private information before uploading it.** Remove home addresses, private contact details, and confidential employer or customer information. Deleting the file later does not remove its past versions.
 
-When a redacted resume is ready, create an `assets` folder, add the PDF there, and add a real link such as `<a href="./assets/yogesh-belwal-resume.pdf">View resume (PDF)</a>` in the hero or Connect section. A normal PDF link also works on devices that preview rather than download PDFs.
+Do not upload or offer a downloadable resume unless Yogesh explicitly supplies a public-safe version for that purpose. Content supplied for writing the website is not permission to publish the source document.
+
+Only after that explicit permission and file are supplied, create an `assets` folder, add the public-safe PDF there, and add a real link such as `<a href="./assets/yogesh-belwal-resume.pdf">View resume (PDF)</a>` in the hero or Connect section. A normal PDF link also works on devices that preview rather than download PDFs.
 
 Add LinkedIn only after its real profile URL is supplied. Use a descriptive ordinary link in Connect. Never publish placeholder destinations.
 
